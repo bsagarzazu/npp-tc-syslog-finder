@@ -56,7 +56,7 @@ jobs:
       contents: write
     steps:
     - name: Download release archives
-      uses: actions/download-artifact@v7
+      uses: actions/download-artifact@v8
       with:
         pattern: TCSyslogFinder_${{ github.ref_name }}_*.zip
         path: release-artifacts
